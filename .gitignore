@@ -1,0 +1,17 @@
+/venv
+/old
+/.ipynb_checkpoints
+.ipynb_checkpoints
+__pycache__
+ca_chain
+certfile
+keyfile
+geckodriver.log
+.env
+.vs
+.vscode
+pandas.ipynb
+notebooks/*.nbconvert.ipynb
+*.nbconvert.ipynb
+data/
+models/
